@@ -18,8 +18,7 @@ function renderRulesContent(){
   if(!el) return;
   const url = RULES_PDF_URL+'?t='+Date.now();
   el.innerHTML = '<div class="step step-emphasis"><div class="step-head"><span class="step-title">Rules</span></div>'
-    + '<div class="step-sub">Click below to download the current rules PDF.</div>'
+    + '<div class="step-sub">Click below to download the current Alpha rules PDF.</div>'
     + '<a class="btn primary" href="'+url+'" download="rules.pdf">&#128190; Download Rules PDF</a>'
-    + '<p class="empty-note" style="margin-top:10px;">Having trouble? <a href="'+url+'" target="_blank" style="color:var(--cyan-bright);">Open the PDF directly</a> instead \u2014 this should open <code>'+escapeHtml(url)+'</code> in a new tab. If that also fails to load, rules.pdf either isn\u2019t in the repo yet or isn\u2019t sitting next to index.html.</p>'
     + '</div>';
 }
